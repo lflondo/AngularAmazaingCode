@@ -1,0 +1,9 @@
+.dark{
+  background-color: black;
+  color: white;
+  text-shadow: 2px 4px 10px rgb(116, 219, 233);
+}
+.form-error{
+  font-size:0.8em;
+  color: red;
+}
